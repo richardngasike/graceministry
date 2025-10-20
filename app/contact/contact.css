@@ -1,0 +1,289 @@
+.contact {
+       padding-top: 100px;
+     }
+
+     .hero-section {
+       padding: 4rem 2rem;
+       text-align: center;
+        background-image: url('/contacthero.jpg');
+        background-size: cover;
+        background-position: center;
+        color: white;
+       margin-bottom: 3rem;
+     }
+
+     .hero-section h1 {
+       font-size: 3rem;
+       color: #be0000;
+       margin-bottom: 1rem;
+       font-weight: bold;
+     }
+
+     .hero-section p {
+       font-size: 1.2rem;
+       max-width: 800px;
+       margin: 0 auto;
+       color: #ffffff;
+     }
+
+     .contact-details {
+       padding: 2rem;
+       max-width: 1200px;
+       margin: 0 auto;
+     }
+
+     .contact-details h2 {
+       text-align: center;
+       font-size: 2.5rem;
+       color: #be0000;
+       margin-bottom: 2rem;
+     }
+
+     .contact-grid {
+       display: grid;
+       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+       gap: 2rem;
+     }
+
+     .contact-card {
+       background: white;
+       padding: 1.5rem;
+       border-radius: 10px;
+       box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+       text-align: center;
+     }
+
+     .contact-image {
+       width: 100%;
+       height: 200px;
+       object-fit: cover;
+       border-radius: 8px;
+       margin-bottom: 1rem;
+     }
+
+     .contact-card h3 {
+       color: #be0000;
+       margin-bottom: 1rem;
+     }
+
+     .contact-card p {
+       color: #666;
+       line-height: 1.6;
+     }
+
+     .contact-card a {
+       color: #be0000;
+       text-decoration: none;
+     }
+
+     .contact-card a:hover {
+       color: #a60000;
+     }
+
+     .ministry-info {
+       padding: 4rem 2rem;
+       background: #f8f9fa;
+     }
+
+     .ministry-info h2 {
+       text-align: center;
+       font-size: 2.5rem;
+       color: #be0000;
+       margin-bottom: 2rem;
+     }
+
+     .info-content {
+       display: grid;
+       grid-template-columns: 2fr 1fr;
+       gap: 3rem;
+       max-width: 1200px;
+       margin: 0 auto;
+       align-items: center;
+     }
+
+     .info-text p {
+       color: #555;
+       line-height: 1.7;
+       margin-bottom: 1rem;
+     }
+
+     .info-text strong {
+       color: #be0000;
+     }
+
+     .info-image img {
+       width: 100%;
+       height: 300px;
+       object-fit: cover;
+       border-radius: 10px;
+     }
+
+     .contact-form-section {
+       padding: 4rem 2rem;
+       max-width: 800px;
+       margin: 0 auto;
+     }
+
+     .contact-form-section h2 {
+       text-align: center;
+       font-size: 2.5rem;
+       color: #be0000;
+       margin-bottom: 2rem;
+     }
+
+     .contact-form {
+       display: flex;
+       flex-direction: column;
+       gap: 1.5rem;
+     }
+
+     .form-group {
+       display: flex;
+       flex-direction: column;
+       gap: 0.5rem;
+     }
+
+     .form-group label {
+       font-size: 1rem;
+       color: #333;
+       font-weight: bold;
+     }
+
+     .form-group input,
+     .form-group textarea {
+       padding: 0.75rem;
+       border: 1px solid #ccc;
+       border-radius: 5px;
+       font-size: 1rem;
+       background: rgba(255, 255, 255, 0.9);
+     }
+
+     .form-group textarea {
+       resize: vertical;
+     }
+
+     .submit-button {
+       padding: 1rem;
+       background: #be0000;
+       color: white;
+       border: none;
+       border-radius: 5px;
+       cursor: pointer;
+       font-size: 1rem;
+       font-weight: bold;
+       transition: all 0.3s;
+     }
+
+     .submit-button:hover {
+       background: #a60000;
+       transform: translateY(-2px);
+     }
+
+     .social-section {
+       padding: 4rem 2rem;
+       text-align: center;
+       background: #f8f9fa;
+     }
+
+     .social-section h2 {
+       font-size: 2.5rem;
+       color: #be0000;
+       margin-bottom: 2rem;
+     }
+
+     .social-links {
+       display: flex;
+       gap: 1.5rem;
+       justify-content: center;
+       flex-wrap: wrap;
+     }
+
+     .social-icon {
+       width: 32px;
+       height: 32px;
+       transition: opacity 0.3s;
+     }
+
+     .social-links a:hover .social-icon {
+       opacity: 0.7;
+     }
+
+     .whatsapp-float {
+       position: fixed;
+       bottom: 20px;
+       right: 20px;
+       z-index: 1000;
+       background: #25D366;
+       border-radius: 50%;
+       padding: 1rem;
+       box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+       transition: transform 0.3s;
+     }
+
+     .whatsapp-float:hover {
+       transform: scale(1.1);
+     }
+
+     .whatsapp-icon {
+       width: 32px;
+       height: 32px;
+     }
+
+     @media (max-width: 768px) {
+       .hero-section h1,
+       .contact-details h2,
+       .ministry-info h2,
+       .contact-form-section h2,
+       .social-section h2 {
+         font-size: 2rem;
+       }
+
+       .hero-section p {
+         font-size: 1rem;
+       }
+
+       .contact-grid {
+         grid-template-columns: 1fr;
+       }
+
+       .info-content {
+         grid-template-columns: 1fr;
+         gap: 2rem;
+       }
+
+       .social-links {
+         gap: 1rem;
+       }
+     }
+
+     @media (max-width: 480px) {
+       .contact {
+         padding-top: 80px;
+       }
+
+       .hero-section,
+       .contact-details,
+       .ministry-info,
+       .contact-form-section,
+       .social-section {
+         padding: 2rem 1rem;
+       }
+
+       .contact-image,
+       .info-image img {
+         height: 60%;
+         width: 100%;
+       }
+
+       .social-icon,
+       .whatsapp-icon {
+         width: 24px;
+         height: 24px;
+       }
+
+       .whatsapp-float {
+         bottom: 15px;
+         right: 15px;
+         padding: 0.75rem;
+       }
+     }

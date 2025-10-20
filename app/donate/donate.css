@@ -1,0 +1,446 @@
+.donate {
+  padding-top: 100px;
+}
+
+.hero-section {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(190, 0, 0, 0.1), rgba(255, 255, 255, 0.9));
+  margin-bottom: 3rem;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  color: #be0000;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.hero-section p {
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  color: #333;
+}
+
+.impact-section {
+  padding: 4rem 2rem;
+  background: #f8f9fa;
+}
+
+.impact-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #be0000;
+  margin-bottom: 3rem;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.impact-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.impact-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.impact-card h3 {
+  color: #be0000;
+  margin-bottom: 1rem;
+}
+
+.impact-card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.about-donation {
+  padding: 4rem 2rem;
+}
+
+.about-donation h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #be0000;
+  margin-bottom: 2rem;
+}
+
+.donation-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.donation-text p {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.donation-text strong {
+  color: #be0000;
+}
+
+.donation-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.stat-item h3 {
+  font-size: 2rem;
+  color: #be0000;
+  margin-bottom: 0.5rem;
+}
+
+.stat-item p {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.donation-image img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.donation-methods {
+  padding: 4rem 2rem;
+  background: #f8f9fa;
+}
+
+.donation-methods h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #be0000;
+  margin-bottom: 1rem;
+}
+
+.methods-note {
+  text-align: center;
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+}
+
+.methods-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.method-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.method-card.primary {
+  border: 3px solid #be0000;
+}
+
+.method-card h3 {
+  color: #be0000;
+  margin-bottom: 1rem;
+}
+
+.mpesa-info {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.mpesa-info p {
+  margin-bottom: 0.5rem;
+  color: #555;
+}
+
+.mpesa-info ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+  color: #666;
+}
+
+.mpesa-info li {
+  margin-bottom: 0.3rem;
+}
+
+.method-info {
+  margin-bottom: 1.5rem;
+  color: #666;
+}
+
+.donate-button {
+  padding: 1rem 2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s;
+  font-size: 1rem;
+}
+
+.donate-button.primary {
+  background: #be0000;
+  color: white;
+}
+
+.donate-button.primary:hover {
+  background: #a60000;
+  transform: translateY(-2px);
+}
+
+.donate-button.secondary {
+  background: transparent;
+  color: #be0000;
+  border: 2px solid #be0000;
+}
+
+.donate-button.secondary:hover {
+  background: #be0000;
+  color: white;
+}
+
+.donation-amounts {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.donation-amounts h2 {
+  font-size: 2.5rem;
+  color: #be0000;
+  margin-bottom: 1rem;
+}
+
+.donation-amounts p {
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.amount-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.amount-btn {
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #be0000;
+  background: white;
+  color: #be0000;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: bold;
+}
+
+.amount-btn:hover {
+  background: #be0000;
+  color: white;
+}
+
+.amount-btn.custom {
+  background: #be0000;
+  color: white;
+}
+
+.testimonials {
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #be0000, #ff4757);
+  color: white;
+}
+
+.testimonials h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.testimonial-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+.testimonial-card p {
+  font-size: 1.1rem;
+  font-style: italic;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.testimonial-card h4 {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.cta-section {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: #f8f9fa;
+}
+
+.cta-section h2 {
+  font-size: 2.5rem;
+  color: #be0000;
+  margin-bottom: 1rem;
+}
+
+.cta-section p {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-button {
+  padding: 1rem 2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.cta-button.primary {
+  background: #be0000;
+  color: white;
+}
+
+.cta-button.primary:hover {
+  background: #a60000;
+  transform: translateY(-2px);
+}
+
+.cta-button.secondary {
+  background: transparent;
+  color: #be0000;
+  border: 2px solid #be0000;
+}
+
+.cta-button.secondary:hover {
+  background: #be0000;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-section h1,
+  .impact-section h2,
+  .about-donation h2,
+  .donation-methods h2,
+  .donation-amounts h2,
+  .testimonials h2,
+  .cta-section h2 {
+    font-size: 2rem;
+  }
+
+  .hero-section p,
+  .donation-amounts p,
+  .cta-section p {
+    font-size: 1rem;
+  }
+
+  .impact-grid,
+  .donation-stats,
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .donation-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .methods-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .amount-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .amount-btn {
+    width: 200px;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cta-button {
+    width: 100%;
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .donate {
+    padding-top: 80px;
+  }
+
+  .hero-section,
+  .impact-section,
+  .about-donation,
+  .donation-methods,
+  .donation-amounts,
+  .testimonials,
+  .cta-section {
+    padding: 2rem 1rem;
+  }
+
+  .impact-image,
+  .donation-image img {
+    height: 150px;
+  }
+
+  .amount-btn {
+    width: 100%;
+    max-width: 200px;
+  }
+}

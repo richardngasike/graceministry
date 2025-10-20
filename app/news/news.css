@@ -1,0 +1,15 @@
+.news {
+  padding: 100px 2rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.news h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.news article {
+  margin-top: 1rem;
+}

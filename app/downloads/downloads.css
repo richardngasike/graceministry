@@ -1,0 +1,24 @@
+.downloads {
+  padding: 100px 2rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.downloads h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.downloads ul {
+  list-style: none;
+}
+
+.downloads ul li {
+  margin: 0.5rem 0;
+}
+
+.downloads ul li a {
+  color: #3498db;
+  text-decoration: none;
+}
